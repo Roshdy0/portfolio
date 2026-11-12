@@ -9,6 +9,15 @@ import { faLink } from "@fortawesome/free-solid-svg-icons";
 const Projects = () => {
 	const projects = [
 		{
+			title: "Dr. Sabreen Clinic & Medical Platform",
+			description:
+				"A high-performance responsive medical clinic website featuring dynamic pregnancy calculators, video reels section, patient testimonials, and streamlined single-column layouts optimized for Core Web Vitals.",
+			image: "/images/Projects/dr-sabreen-clinic.webp",
+			github: "https://github.com/Roshdy0/dr-sabreen-clinic",
+			demo: "https://dr-sabreen-clinic.vercel.app/",
+			tech: ["Next.js", "React.js", "Tailwind CSS", "Framer Motion", "Core Web Vitals"],
+		},
+		{
 			title: "Luxury Digital Wedding Invitation",
 			description: "An interactive and elegant digital wedding invitation web app featuring a real-time countdown, custom glassmorphic UI, and seamless WhatsApp RSVP API integration.",
 			image: "/images/Projects/wedding-invitation.webp",
@@ -47,14 +56,6 @@ const Projects = () => {
 			github: "https://github.com/Roshdy0/pro-admin-dashboard",
 			demo: "/Projects/Dashboard/index.html",
 			tech: ["HTML5", "CSS3", "jQuery", "Chart.js"],
-		},
-		{
-			title: "Smart Task Manager",
-			description: "A streamlined task management app featuring persistent local storage and dynamic UI updates. user-centric interface for efficient daily productivity.",
-			image: "/images/Projects/ToDo Application.webp",
-			github: "https://github.com/Roshdy0/ToDo-List/tree/main",
-			demo: "/Projects/ToDoList/index.html",
-			tech: ["HTML5", "CSS3", "JavaScript", "Local Storage"],
 		},
 	];
 
