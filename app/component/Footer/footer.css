@@ -1,0 +1,20 @@
+.footer-section {
+	z-index: 10;
+	position: relative;
+	background: var(--bg-card);
+	backdrop-filter: blur(var(--glass-blur));
+	border-top: 1px solid var(--glass-border);
+}
+
+.signature-text {
+	font-size: 1rem;
+	color: var(--text-main);
+	font-weight: 500;
+}
+
+.signature-text .name,
+.signature-text .ai {
+	color: var(--neon-purple);
+	text-shadow: var(--purple-glow);
+	font-weight: 700;
+}
