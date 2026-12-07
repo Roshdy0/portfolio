@@ -84,11 +84,7 @@
 		.mobile-menu {
 			position: absolute;
 			top: 6rem;
-<<<<<<< HEAD
 			inset-inline-start: 5%;
-=======
-			left: 5%;
->>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 			width: 90%;
 			background: var(--bg-card);
 			-webkit-backdrop-filter: blur(20px);

@@ -14,11 +14,7 @@
 
 		&:hover {
 			border-color: var(--neon-blue);
-<<<<<<< HEAD
 			transform: translateX(var(--hover-x, 10px));
-=======
-			transform: translateX(10px);
->>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 		}
 
 		.info-icon {
