@@ -32,8 +32,13 @@
 		position: relative;
 		max-width: 850px;
 		margin: 0 auto;
+<<<<<<< HEAD
 		border-inline-start: 2px solid var(--glass-border);
 		padding-inline-start: 1.5rem;
+=======
+		border-left: 2px solid var(--glass-border);
+		padding-left: 1.5rem;
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 
 		.timelineItem {
 			position: relative;
@@ -44,7 +49,11 @@
 
 			.timelineDot {
 				position: absolute;
+<<<<<<< HEAD
 				inset-inline-start: calc(-1.5rem - 6px);
+=======
+				left: calc(-1.5rem - 6px);
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 				top: 1.5rem;
 				width: 10px;
 				height: 10px;
@@ -62,7 +71,10 @@
 				border-radius: 12px;
 				padding: 1.5rem;
 				transition: var(--smooth);
+<<<<<<< HEAD
 				text-align: start;
+=======
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 
 				&:hover {
 					border-color: var(--neon-purple);
@@ -98,11 +110,19 @@
 
 				.descriptionList {
 					margin-top: 1rem;
+<<<<<<< HEAD
 					padding-inline-start: 0;
 
 					li {
 						position: relative;
 						padding-inline-start: 1.25rem;
+=======
+					padding-left: 0;
+
+					li {
+						position: relative;
+						padding-left: 1.25rem;
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 						color: var(--text-muted);
 						font-size: 0.925rem;
 						line-height: 1.6;
@@ -113,9 +133,15 @@
 						}
 
 						&::before {
+<<<<<<< HEAD
 							content: "▹";
 							position: absolute;
 							inset-inline-start: 0;
+=======
+							content: '▹';
+							position: absolute;
+							left: 0;
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 							color: var(--neon-purple);
 							font-weight: bold;
 						}

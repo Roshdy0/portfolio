@@ -31,7 +31,11 @@
 	.hero-description {
 		font-size: 1rem;
 		line-height: 1.4;
+<<<<<<< HEAD
 		text-align: start;
+=======
+		text-align: justify;
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 		margin-bottom: 30px;
 		color: var(--text-muted);
 	}

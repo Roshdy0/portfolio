@@ -88,10 +88,13 @@
 	transform: scale(1.1);
 }
 
+<<<<<<< HEAD
 .project-content {
 	text-align: start;
 }
 
+=======
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 .project-content h3 {
 	color: var(--text-main);
 	font-size: 1.5rem;
@@ -100,8 +103,13 @@
 }
 
 .project-content p {
+<<<<<<< HEAD
 	line-height: 1.6;
 	font-size: 1rem;
+=======
+	line-height: 1.2;
+	font-size: 1.2rem;
+>>>>>>> b88ff4ff54f8a6515b772b0588a57dd7fe9633b5
 	color: var(--text-muted);
 }
 
