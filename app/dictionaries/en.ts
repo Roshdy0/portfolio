@@ -1,3 +1,5 @@
+// @/app/dictionaries/en.ts
+
 export const en = {
 	nav: {
 		home: "home",
@@ -16,11 +18,11 @@ export const en = {
 		themeDarkAria: "Switch to dark mode",
 	},
 	hero: {
-		subtitle: "Frontend Developer | Next.js & React.js",
+		subtitle: "Frontend Developer (React.js, Next.js, TypeScript) ",
 		greeting: "I'm",
 		name: "Roshdy Mammdouh",
 		description:
-			"Performance-driven Frontend Developer with 3+ years of experience specializing in React.js, Next.js (App Router), TypeScript, and Tailwind CSS. Proven track record in architecting fast, scalable web applications with a strong focus on optimizing Core Web Vitals (LCP, TBT, CLS), implementing modern state management, and delivering maximum performance with seamless UI/UX.",
+			"Performance-driven Frontend Developer with 3+ years of experience building scalable, accessible web applications using React.js, Next.js (App Router), TypeScript, and Tailwind CSS. Proven track record achieving 100/100 Google Lighthouse scores across SEO, Accessibility, and Best Practices with Core Web Vitals (LCP ≤ 1.1s), clean component-driven architecture, and seamless REST API integration.",
 		downloadCv: "Download CV",
 		downloadCvAria: "Download CV",
 		contactMe: "Contact Me",
@@ -32,9 +34,9 @@ export const en = {
 		titleHighlight: "Skills",
 		items: [
 			{
-				name: "Core Frontend Stack",
+				name: "Frontend Development",
 				level: "Advanced",
-				lan: "HTML5, CSS3, JavaScript (ES6+), React.js, Next.js",
+				lan: "HTML5, CSS3, JavaScript (ES6+, OOP, DOM/BOM), React.js, Next.js, TypeScript, jquery",
 			},
 			{
 				name: "Modern Styling",
@@ -44,22 +46,22 @@ export const en = {
 			{
 				name: "Architecture & APIs",
 				level: "Intermediate",
-				lan: "Zustand, React Query, Context API, REST APIs, Axios",
+				lan: "Zustand, Context API, React Hook Form, REST API Integration, Asynchronous JavaScript (Promises, Async/Await), JSON",
 			},
 			{
 				name: "The Analytical Edge",
 				level: "Advanced",
-				lan: "Automation (VBA), SQL Server, Database Management & Design",
-			},
-			{
-				name: "Optimized Soft Skills",
-				level: "Advanced",
-				lan: "Business Suite: Microsoft Office, UI/UX Tools: Adobe Photoshop",
+				lan: "VBA, SQL Server, Database Management & Design",
 			},
 			{
 				name: "Design & Productivity",
 				level: "Advanced",
 				lan: "Problem Solving, Attention to Detail, Analytical Thinking, Continuous Learning",
+			},
+			{
+				name: "E-Commerce & CMS",
+				level: "Intermediate",
+				lan: "Shopify (Liquid), WordPress, WooCommerce, ExpandCart, Payment Gateway Integration",
 			},
 		],
 	},
@@ -69,17 +71,16 @@ export const en = {
 		avatarAlt: "Roshdy_Mammdouh_Frontend_React_NextJS",
 		greetingPrefix: "Hello, I'm",
 		name: "Roshdy Mammdouh",
-		role: "Frontend Developer | Next.js & React.js",
+		role: "Frontend Developer (React.js, Next.js, TypeScript)",
 		bioPart1:
-			"My journey into web development didn't start with just code; it started with systems. With a background in Management Information Systems (MIS), I developed a strong foundation in analyzing complex data and understanding how robust systems work behind the scenes. This analytical mindset naturally drove me toward frontend architecture, where I found my true passion: bridging the gap between solid system logic and seamless user experiences.",
-		bioPart2Prefix: "Today, I specialize in engineering high-performance web applications using",
+			"I approach frontend engineering through a systems and analytical lens shaped by my background in Management Information Systems (MIS). Understanding how data flows, how rules are structured, and how systems behave behind the scenes helps me build clean component architectures and predictable state flows that support smooth user experiences.",
+		bioPart2Prefix: "Today, I build fast, scalable web applications with",
 		bioPart2Middle: "and",
-		bioPart2Suffix:
-			"I obsess over Core Web Vitals, clean state management, and pixel-perfect UIs to ensure that every project I build is not only visually striking but also lightning-fast, scalable, and highly accessible.",
+		bioPart2Suffix: "prioritizing Core Web Vitals, accessibility, and maintainable UI code so every interface performs reliably across devices.",
 		stats: {
-			experience: { value: "3+", label: "Years of Exp." },
-			projects: { value: "25+", label: "Projects Done" },
-			cleanCode: { value: "100%", label: "Clean Code" },
+			experience: { value: "3+", label: "Years of Experience." },
+			projects: { value: "25+", label: "Projects Delivered" },
+			cleanCode: { value: "100%", label: "Lighthouse Score" },
 		},
 	},
 	career: {
@@ -88,28 +89,67 @@ export const en = {
 		titleHighlight: "Journey",
 		subtitle: "My professional timeline and engineering experience",
 		accomplishmentsSuffix: "accomplishments",
+		showMore: "Show Full Journey",
+		showLess: "Show Less",
 		items: [
+			// 1 - Dr. Sabreen Clinic – Medical Platform
 			{
 				id: "exp-1",
-				role: "Contract Frontend Developer",
-				period: "Jun 2023 – Present",
+				role: "Frontend Developer | Dr. Sabreen Clinic – Medical Platform",
+				period: "Oct 2026 – Nov 2026",
 				highlights: [
-					"Engineered high-performance web applications using Next.js (App Router), TypeScript, and Tailwind CSS.",
-					"Optimized Core Web Vitals (LCP < 1.1s, 0ms TBT) achieving 100% Lighthouse Accessibility & SEO scores.",
-					"Implemented clean state management using Zustand with persistent dynamic updates.",
+					"Engineered a mobile-first,  medical platform using Next.js (App Router), TypeScript, and Tailwind CSS with Light/Dark mode support, service showcases, FAQs, and Google Maps integration.",
+					"Built interactive Pregnancy Due-Date (gestational age, trimester, progress tracking) and Ovulation/Fertility Calculators alongside a tabbed appointment booking & WhatsApp inquiry flow.",
+					"Achieved 100/100 scores across SEO, Accessibility, Best Practices, and Agentic Browsing readiness through semantic HTML, structured metadata, and Core Web Vitals optimization.",
 				],
 			},
+			// 2 - Luxury Digital Wedding Invitation Platform
 			{
 				id: "exp-2",
-				role: "Frontend Developer (E-commerce Solutions)",
-				period: "Sep 2021 – May 2023",
+				role: "Frontend Developer | Luxury Digital Wedding Invitation Platform",
+				period: "Jul 2026 – Aug 2026",
 				highlights: [
-					"Spearheaded frontend architecture for custom e-commerce storefronts, doubling page load speeds.",
-					"Implemented lazy loading, asset optimization, and clean component-driven architecture.",
+					"Engineered a dark-mode, RTL Arabic Glassmorphic invitation platform using Next.js (App Router), React, TypeScript, Tailwind CSS, and Framer Motion.",
+					"Designed an animated interactive entry gate and fluid micro-interactions alongside a live countdown timer, responsive photo gallery, Google Maps venue integration, and a WhatsApp RSVP form.",
+					"Optimized asset loading and component rendering to achieve 100/100 Google Lighthouse scores in Accessibility and SEO across mobile and desktop viewport.",
 				],
 			},
+			// 3 - STORE.DEV – E-Commerce Platform
 			{
 				id: "exp-3",
+				role: "Frontend Developer — STORE.DEV (E-Commerce Platform)",
+				period: "Jun 2026 – Jul 2026",
+				highlights: [
+					"Built a full-flow e-commerce web application using Next.js (App Router), TypeScript, and Tailwind CSS, featuring dynamic product routes (/product/[id]), search and filtering, recently viewed tracking, and Light/Dark Mode.",
+					"Engineered persistent client-side state for a Wishlist (/wishlist), interactive mini-cart dropdown, full shopping cart (/cart) with live quantity and subtotal updates, and a multi-option checkout flow (/checkout).",
+					"Achieved 100/100 Lighthouse scores in Best Practices and SEO with an LCP of 1.1s through image and bundle optimization.",
+				],
+			},
+			// 4 - Roshdy Dev – Digital Storefront & UI Kits
+			{
+				id: "exp-4",
+				role: "Frontend Developer | Roshdy Dev – Digital Storefront & UI Kits (Shopify & Liquid)",
+				period: "Nov 2025 – Dec 2025",
+				highlights: [
+					"Engineered a custom dark-mode e-commerce storefront using Shopify & Liquid, featuring modular collections, a cart drawer, search suggestions, and an Engineering Journal blog architecture.",
+					"Optimized on-page metadata, alt-text accessibility, and asset delivery, achieving a 100/100 Google Lighthouse SEO score.",
+				],
+			},
+			// 5 - Mine Store – E-Commerce Platform
+			{
+				id: "exp-5",
+				role: "Web & E-commerce Developer | Mine Store (Giza, Egypt – Hybrid)",
+				period: "Sep 2021 – May 2023",
+				highlights: [
+					"Owned the end-to-end frontend design, custom coding, and administration of the Mine e-commerce storefront on the Expand Cart platform.",
+					"Configured payment gateways, product catalog databases, sizing structures, and inventory workflows to support smooth end-to-end checkout operations.",
+					"Doubled page load speeds and boosted organic search visibility SEO through JavaScript optimization, lazy loading, and structured media/asset formatting.",
+					"Collaborated directly with Expand Cart technical teams to master platform capabilities, resolve complex access issues, and maintain cross-browser compatibility.",
+				],
+			},
+			// 6 - MIS Analyst (Internship)
+			{
+				id: "exp-6",
 				role: "MIS Analyst (Internship)",
 				company: "Ministry of Military Production",
 				period: "Dec 2020 – Jan 2021",
@@ -118,12 +158,40 @@ export const en = {
 					"Supervised critical data backup workflows to prevent data loss across governmental databases.",
 				],
 			},
+			// 7 - Web Developer Trainee (Internship)
 			{
-				id: "exp-4",
+				id: "exp-7",
 				role: "Web Developer Trainee",
 				company: "Vodafone",
 				period: "Dec 2019 – Feb 2020",
-				highlights: ["Collaborated with senior engineers to translate UI mockups into responsive web interfaces using HTML5, CSS3, and JavaScript."],
+				highlights: [
+					"Trained in frontend fundamentals (HTML5, CSS3, JavaScript), building practical web interfaces and writing custom scripts tailored for VIP client workflows.",
+					"Supported daily operational documentation and delivered structured end-of-day progress reports to supervising management.",
+				],
+			},
+			// 8 - Information Systems Specialist
+			{
+				id: "exp-8",
+				role: "Information Systems Specialist",
+				company: "Market El-Mustafa",
+				period: "Jan 2018 – Dec 2019",
+				highlights: [
+					"Operational Analysis & Stakeholder Pitching: Analyzed hypermarket operational workflows, identified manual tracking vulnerabilities, and presented a structured automation proposal directly to executive ownership.",
+					"Excel VBA & Custom UI Automation: Designed and built custom Excel VBA applications featuring user-friendly GUI forms (UserForms) for security-logged employee attendance and warehouse inventory tracking.",
+					"Data Integrity & Access Control: Automated record logging into password-protected Excel databases, eliminating unauthorized edits, accidental deletions, and manual data entry errors.",
+				],
+			},
+			// 9 - Data Entry & MIS Specialist
+			{
+				id: "exp-9",
+				role: "Data Entry & MIS Specialist",
+				company: "United Storage Company",
+				period: "Nov 2012 – Jan 2013",
+				highlights: [
+					"Data Processing & Digitization: Accurately entered, structured, and verified operational records prior to system ingestion.",
+					"Database Management & Integrity: Performed end-of-day data logging and record updates into centralized company databases, ensuring high accuracy and consistency.",
+					"Management Reporting: Compiled and submitted regular status reports to the administration department to support daily operational tracking.",
+				],
 			},
 		],
 	},

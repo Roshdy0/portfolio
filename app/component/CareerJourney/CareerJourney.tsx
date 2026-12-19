@@ -1,11 +1,17 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { useLanguage } from "@/app/context/LanguageContext";
 import styles from "./CareerJourney.module.css";
 
+const INITIAL_VISIBLE_COUNT = 3;
+
 export const CareerJourney: React.FC = () => {
 	const { t } = useLanguage();
+	const [showAll, setShowAll] = useState(false);
+
+	const visibleItems = showAll ? t.career.items : t.career.items.slice(0, INITIAL_VISIBLE_COUNT);
+	const hasMore = t.career.items.length > INITIAL_VISIBLE_COUNT;
 
 	return (
 		<section id="CareerJourney" aria-label={t.career.ariaLabel} className={styles.careerSection}>
@@ -17,20 +23,17 @@ export const CareerJourney: React.FC = () => {
 			</div>
 
 			<div className={styles.timeline}>
-				<div className="grid grid-cols-1 gap-8 md:gap-10">
-					{t.career.items.map((item) => (
+				<div className="grid grid-cols-1 gap-5 md:gap-10">
+					{visibleItems.map((item) => (
 						<article key={item.id} className={styles.timelineItem}>
+							<span className={styles.sideDate}>{item.period}</span>
 							<span className={styles.timelineDot} aria-hidden="true" />
 
 							<div className={styles.card}>
 								<header className={styles.cardHeader}>
-									<div className="grid grid-cols-1 gap-1 md:grid-cols-[1fr_auto] md:items-center">
-										<div>
-											<h3 className={styles.roleTitle}>{item.role}</h3>
-											{item.company && <span className={styles.companyName}>{item.company}</span>}
-										</div>
-										<span className={styles.dateBadge}>{item.period}</span>
-									</div>
+									<span className={styles.mobileDateBadge}>{item.period}</span>
+									<h3 className={styles.roleTitle}>{item.role}</h3>
+									{item.company && <span className={styles.companyName}>{item.company}</span>}
 								</header>
 
 								<ul className={styles.descriptionList} aria-label={`${item.role} ${t.career.accomplishmentsSuffix}`}>
@@ -43,6 +46,15 @@ export const CareerJourney: React.FC = () => {
 					))}
 				</div>
 			</div>
+
+			{hasMore && (
+				<div className={styles.showMoreWrapper}>
+					<button type="button" onClick={() => setShowAll((prev) => !prev)} className={styles.viewMoreBtn} aria-expanded={showAll}>
+						<span>{showAll ? t.career.showLess : `${t.career.showMore} (${t.career.items.length})`}</span>
+						<i className={`fa-solid ${showAll ? "fa-chevron-up" : "fa-chevron-down"}`} aria-hidden="true" />
+					</button>
+				</div>
+			)}
 		</section>
 	);
 };

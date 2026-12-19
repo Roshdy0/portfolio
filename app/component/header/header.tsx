@@ -52,10 +52,6 @@ const Header = () => {
 
 					<ThemeToggle />
 
-					<a href="https://linktr.ee/Roshdy_Mammdouh" target="_blank" rel="noopener noreferrer" className="cta-button hidden md:block" aria-label={t.nav.cta}>
-						{t.nav.cta}
-					</a>
-
 					{/* Mobile Menu */}
 					<button
 						type="button"

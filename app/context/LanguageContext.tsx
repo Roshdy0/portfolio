@@ -1,3 +1,4 @@
+// @/app/context/LanguageContext.tsx
 "use client";
 
 import React, { createContext, useContext, useEffect, useState } from "react";
@@ -44,10 +45,17 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 		updateDocumentAttributes(newLang);
 	};
 
-	// التبديل السريع بين العربي والإنجليزي
+	// التبديل السريع والناعم بين العربي والإنجليزي
 	const toggleLang = () => {
 		const nextLang: Lang = lang === "en" ? "ar" : "en";
-		setLang(nextLang);
+
+		if (typeof document !== "undefined" && "startViewTransition" in document) {
+			(document as Document & { startViewTransition: (cb: () => void) => void }).startViewTransition(() => {
+				setLang(nextLang);
+			});
+		} else {
+			setLang(nextLang);
+		}
 	};
 
 	const t = lang === "ar" ? ar : en;

@@ -1,16 +1,24 @@
 /* CareerJourney.module.css */
 .careerSection {
-	padding: 5rem 1rem;
+	padding: 3.5rem 1rem;
 	color: var(--text-main);
 	position: relative;
 
+	@media (min-width: 768px) {
+		padding: 5rem 1rem;
+	}
+
 	.headerWrapper {
 		text-align: center;
-		margin-bottom: 3.5rem;
+		margin-bottom: 2rem;
+
+		@media (min-width: 768px) {
+			margin-bottom: 3.5rem;
+		}
 
 		.sectionTitle {
-			font-size: 2.25rem;
-			font-weight: 700;
+			font-size: clamp(1.85rem, 5vw, 2.5rem);
+			font-weight: 800;
 			letter-spacing: -0.02em;
 
 			.highlight {
@@ -23,35 +31,65 @@
 
 		.sectionSubtitle {
 			color: var(--text-muted);
-			font-size: 1rem;
+			font-size: 0.925rem;
 			margin-top: 0.5rem;
+
+			@media (min-width: 768px) {
+				font-size: 1rem;
+			}
 		}
 	}
 
 	.timeline {
 		position: relative;
-		max-width: 850px;
+		max-width: 960px;
 		margin: 0 auto;
-		border-inline-start: 2px solid var(--glass-border);
-		padding-inline-start: 1.5rem;
+
+		@media (min-width: 768px) {
+			transform: translateX(4.5rem);
+			border-inline-start: 2px solid var(--glass-border);
+			padding-inline-start: 2rem;
+
+			:global([dir="rtl"]) & {
+				transform: translateX(-4.5rem);
+			}
+		}
 
 		.timelineItem {
 			position: relative;
 
-			&:last-child {
-				margin-bottom: 0;
+			.sideDate {
+				display: none;
+
+				@media (min-width: 768px) {
+					display: block;
+					position: absolute;
+					inset-inline-start: -13rem;
+					top: 1.45rem;
+					width: 9.5rem;
+					text-align: end;
+					font-size: 0.85rem;
+					font-weight: 600;
+					color: var(--text-muted);
+					white-space: nowrap;
+				}
 			}
 
 			.timelineDot {
-				position: absolute;
-				inset-inline-start: calc(-1.5rem - 6px);
-				top: 1.5rem;
-				width: 10px;
-				height: 10px;
-				border-radius: 50%;
-				background-color: var(--neon-purple);
-				box-shadow: var(--purple-glow);
-				z-index: 2;
+				display: none;
+
+				@media (min-width: 768px) {
+					display: block;
+					position: absolute;
+					inset-inline-start: calc(-2rem - 6px);
+					top: 1.65rem;
+					width: 10px;
+					height: 10px;
+					border-radius: 50%;
+					background-color: var(--neon-purple);
+					outline: 4px solid var(--bg-main, #0a0a0f);
+					z-index: 2;
+				}
 			}
 
 			.card {
@@ -59,10 +97,15 @@
 				border: 1px solid var(--glass-border);
 				backdrop-filter: blur(var(--glass-blur));
 				-webkit-backdrop-filter: blur(var(--glass-blur));
-				border-radius: 12px;
-				padding: 1.5rem;
+				border-radius: 1rem;
+				padding: 1.15rem;
 				transition: var(--smooth);
 				text-align: start;
+
+				@media (min-width: 768px) {
+					border-radius: 12px;
+					padding: 1.5rem;
+				}
 
 				&:hover {
 					border-color: var(--neon-purple);
@@ -70,43 +113,72 @@
 				}
 
 				.cardHeader {
+					display: flex;
+					flex-direction: column;
+					gap: 0.25rem;
+
+					.mobileDateBadge {
+						display: inline-block;
+						align-self: flex-start;
+						font-size: 0.75rem;
+						font-weight: 600;
+						padding: 0.2rem 0.7rem;
+						margin-bottom: 0.35rem;
+						border-radius: 9999px;
+						background: rgba(139, 92, 246, 0.12);
+						color: var(--neon-purple);
+						border: 1px solid rgba(139, 92, 246, 0.3);
+
+						@media (min-width: 768px) {
+							display: none;
+						}
+					}
+
 					.roleTitle {
-						font-size: 1.25rem;
+						font-size: 1.05rem;
 						font-weight: 700;
+						line-height: 1.4;
 						color: var(--text-main);
 						margin: 0;
+
+						@media (min-width: 768px) {
+							font-size: 1.25rem;
+						}
 					}
 
 					.companyName {
 						color: var(--neon-blue);
 						font-weight: 600;
-						font-size: 0.95rem;
-					}
+						font-size: 0.9rem;
 
-					.dateBadge {
-						display: inline-block;
-						font-size: 0.8rem;
-						font-weight: 600;
-						padding: 0.2rem 0.75rem;
-						border-radius: 9999px;
-						background: var(--progress-bg);
-						color: var(--text-muted);
-						border: 1px solid var(--glass-border);
-						white-space: nowrap;
+						@media (min-width: 768px) {
+							font-size: 0.95rem;
+						}
 					}
 				}
 
 				.descriptionList {
-					margin-top: 1rem;
+					margin-top: 0.85rem;
 					padding-inline-start: 0;
+
+					@media (min-width: 768px) {
+						margin-top: 1rem;
+					}
 
 					li {
 						position: relative;
-						padding-inline-start: 1.25rem;
+						padding-inline-start: 1.15rem;
 						color: var(--text-muted);
-						font-size: 0.925rem;
-						line-height: 1.6;
-						margin-bottom: 0.5rem;
+						font-size: 0.875rem;
+						line-height: 1.55;
+						margin-bottom: 0.45rem;
+
+						@media (min-width: 768px) {
+							padding-inline-start: 1.25rem;
+							font-size: 0.925rem;
+							line-height: 1.6;
+							margin-bottom: 0.5rem;
+						}
 
 						&:last-child {
 							margin-bottom: 0;
@@ -121,6 +193,44 @@
 						}
 					}
 				}
+			}
+		}
+	}
+
+	.showMoreWrapper {
+		margin-top: 2rem;
+		text-align: center;
+
+		@media (min-width: 768px) {
+			margin-top: 2.5rem;
+		}
+
+		.viewMoreBtn {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			gap: 0.5rem;
+			padding: 12px 24px;
+			border-radius: 50px;
+			background: transparent;
+			border: 2px solid var(--neon-purple);
+			color: var(--text-main);
+			font-size: 0.9rem;
+			font-weight: 600;
+			cursor: pointer;
+			transition: all 0.3s ease;
+
+			@media (min-width: 768px) {
+				padding: 14px 32px;
+				font-size: 1rem;
+			}
+
+			&:hover {
+				background: var(--main-gradient);
+				color: white;
+				box-shadow: var(--purple-glow);
+				transform: scale(1.05);
+				border-color: transparent;
 			}
 		}
 	}

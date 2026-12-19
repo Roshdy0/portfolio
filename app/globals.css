@@ -20,12 +20,13 @@
 	}
 }
 
+
 :root {
-	--neon-blue: #0ea5e9;
-	--neon-purple: #6d28d9;
+	--neon-blue: #0369a1;
+	--neon-purple: #5b21b6;
 	--smooth: all 0.3s ease-in-out;
-	--progress-bg: rgba(0, 0, 0, 0.05);
-	--purple-glow: 0 0 20px rgba(168, 85, 247, 0.4);
+	--progress-bg: rgba(0, 0, 0, 0.06);
+	--purple-glow: 0 4px 20px rgba(91, 33, 182, 0.25);
 	--main-gradient: linear-gradient(to right, var(--neon-purple), var(--neon-blue));
 }
 
@@ -35,17 +36,26 @@
 	--text-main: #ffffff;
 	--bg-card: rgba(255, 255, 255, 0.05);
 	--glass-border: rgba(255, 255, 255, 0.1);
-	--text-muted: rgba(255, 255, 255, 0.6);
+	--text-muted: rgba(255, 255, 255, 0.7);
 	--progress-bg: rgba(255, 255, 255, 0.1);
+	--neon-blue: #38bdf8;
+	--neon-purple: #8b5cf6;
+	--purple-glow: 0 0 20px rgba(139, 92, 246, 0.4);
+	--main-gradient: linear-gradient(to right, var(--neon-purple), var(--neon-blue));
 }
 
 [data-theme="light"] {
 	--glass-blur: 8px;
 	--bg-main: #f8fafc;
 	--text-main: #0f172a;
-	--bg-card: rgba(0, 0, 0, 0.05);
-	--glass-border: rgba(0, 0, 0, 0.1);
-	--text-muted: rgba(15, 23, 42, 0.7);
+	--bg-card: rgba(15, 23, 42, 0.04);
+	--glass-border: rgba(15, 23, 42, 0.12);
+	--text-muted: rgba(15, 23, 42, 0.78);
+	--progress-bg: rgba(15, 23, 42, 0.08);
+	--neon-blue: #0369a1;
+	--neon-purple: #5b21b6;
+	--purple-glow: 0 6px 20px rgba(91, 33, 182, 0.22);
+	--main-gradient: linear-gradient(to right, var(--neon-purple), var(--neon-blue));
 }
 
 body {
@@ -65,6 +75,13 @@ body {
 
 html[lang="ar"] body {
 	font-family: var(--font-cairo), "Cairo", sans-serif;
+}
+
+html[dir="rtl"] .gradient-text {
+	background: linear-gradient(to left, var(--neon-purple), var(--neon-blue));
+	-webkit-background-clip: text;
+	background-clip: text;
+	-webkit-text-fill-color: transparent;
 }
 
 a {
@@ -111,27 +128,28 @@ img {
 }
 
 .orb {
+	opacity: 0.22;
+	position: absolute;
 	border-radius: 50%;
 	filter: blur(120px);
-	opacity: 0.15;
-	position: absolute;
+	pointer-events: none;
 	-webkit-filter: blur(120px);
 }
 
 .orb-purple {
-	background: var(--neon-purple);
-	height: 400px;
+	background: radial-gradient(circle, var(--neon-purple) 0%, transparent 70%);
+	height: 500px;
 	inset-inline-end: -100px;
 	top: -100px;
-	width: 400px;
+	width: 500px;
 }
 
 .orb-blue {
-	background: var(--neon-blue);
+	background: radial-gradient(circle, var(--neon-blue) 0%, transparent 70%);
 	bottom: 100px;
-	height: 300px;
+	height: 400px;
 	inset-inline-start: -50px;
-	width: 300px;
+	width: 400px;
 }
 
 .gradient-text {
