@@ -1,14 +1,15 @@
 .hero-section {
 	width: 100%;
 	min-height: 100svh;
-	padding-top: 90px;
-	padding-bottom: 3rem;
+	padding-top: 88px;
+	padding-bottom: 1rem;
 	position: relative;
 	background-color: var(--bg-main);
 
 	@media (min-width: 768px) {
-		padding-top: 110px;
-		padding-bottom: 5rem;
+		height: 100svh;
+		padding-top: 95px;
+		padding-bottom: 1.25rem;
 	}
 
 	.hero-subtitle {
@@ -149,8 +150,8 @@
 
 		@media (min-width: 768px) {
 			border-radius: 2rem;
-			height: clamp(320px, 38vw, 440px);
-			width: clamp(320px, 38vw, 440px);
+			height: clamp(300px, 34vw, 390px);
+			width: clamp(300px, 34vw, 390px);
 		}
 
 		&::before {

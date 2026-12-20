@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { ArrowUp } from "lucide-react";
+import { FaArrowUp } from "react-icons/fa6";
 import { animateScroll as scroll } from "react-scroll";
 import { useLanguage } from "@/app/context/LanguageContext";
 import "./FloatingButtons.css";
@@ -29,7 +29,7 @@ const FloatingButtons = () => {
 	return (
 		<div className={`floating-container ${isVisible ? "visible" : ""}`}>
 			<button onClick={scrollToTop} className="scroll-btn" title={t.floatingButtons.scrollTopTitle} aria-label={t.floatingButtons.scrollTopAria}>
-				<ArrowUp size={24} />
+				<FaArrowUp size={20} aria-hidden="true" />
 			</button>
 		</div>
 	);

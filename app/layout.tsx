@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { ThemeProvider } from "next-themes";
-import "@fortawesome/fontawesome-free/css/all.min.css";
 import { Cairo, Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import SecurityCode from "./component/SecurityCode/SecurityCode";
 import { LanguageProvider } from "./context/LanguageContext";

@@ -1,7 +1,7 @@
 "use client";
 
 import { useTheme } from "next-themes";
-import { Sun, Moon } from "lucide-react";
+import { FaSun, FaMoon } from "react-icons/fa6";
 import { useEffect, useState } from "react";
 import { useLanguage } from "@/app/context/LanguageContext";
 
@@ -17,7 +17,7 @@ const ThemeToggle = () => {
 
 	return (
 		<button onClick={() => setTheme(isDark ? "light" : "dark")} className="theme-toggle" aria-label={isDark ? t.nav.themeLightAria : t.nav.themeDarkAria}>
-			{isDark ? <Sun size={20} /> : <Moon size={20} />}
+			{isDark ? <FaSun size={20} aria-hidden="true" /> : <FaMoon size={20} aria-hidden="true" />}
 		</button>
 	);
 };

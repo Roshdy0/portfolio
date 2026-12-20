@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { FaBolt, FaCode, FaLayerGroup } from "react-icons/fa6";
 import { useLanguage } from "@/app/context/LanguageContext";
 import "./about.css";
 
@@ -35,17 +36,17 @@ const About = () => {
 
 						<div className="stats-grid grid grid-cols-1 sm:grid-cols-3 gap-6">
 							<div className="stat-card">
-								<i className="fa-solid fa-code stat-icon"></i>
+								<FaCode className="stat-icon inline-block" />
 								<h4 className="stat-number">{t.about.stats.experience.value}</h4>
 								<p className="stat-label">{t.about.stats.experience.label}</p>
 							</div>
 							<div className="stat-card">
-								<i className="fa-solid fa-layer-group stat-icon"></i>
+								<FaLayerGroup className="stat-icon inline-block" />
 								<h4 className="stat-number">{t.about.stats.projects.value}</h4>
 								<p className="stat-label">{t.about.stats.projects.label}</p>
 							</div>
 							<div className="stat-card">
-								<i className="fa-solid fa-bolt stat-icon"></i>
+								<FaBolt className="stat-icon inline-block" />
 								<h4 className="stat-number">{t.about.stats.cleanCode.value}</h4>
 								<p className="stat-label">{t.about.stats.cleanCode.label}</p>
 							</div>

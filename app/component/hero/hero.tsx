@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLanguage } from "@/app/context/LanguageContext";
 import "./hero.css";
+import ScrollIndicator from "../FloatingButtons/ScrollIndicator/ScrollIndicator";
 
 const Hero = () => {
 	const { t } = useLanguage();
@@ -41,6 +42,8 @@ const Hero = () => {
 					</div>
 				</div>
 			</div>
+
+			<ScrollIndicator targetId="skills" />
 		</section>
 	);
 };

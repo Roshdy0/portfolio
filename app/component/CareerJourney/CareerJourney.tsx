@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import { FaChevronDown, FaChevronUp } from "react-icons/fa6";
 import { useLanguage } from "@/app/context/LanguageContext";
 import styles from "./CareerJourney.module.css";
 
@@ -51,7 +52,7 @@ export const CareerJourney: React.FC = () => {
 				<div className={styles.showMoreWrapper}>
 					<button type="button" onClick={() => setShowAll((prev) => !prev)} className={styles.viewMoreBtn} aria-expanded={showAll}>
 						<span>{showAll ? t.career.showLess : `${t.career.showMore} (${t.career.items.length})`}</span>
-						<i className={`fa-solid ${showAll ? "fa-chevron-up" : "fa-chevron-down"}`} aria-hidden="true" />
+						{showAll ? <FaChevronUp aria-hidden="true" /> : <FaChevronDown aria-hidden="true" />}
 					</button>
 				</div>
 			)}

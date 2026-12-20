@@ -1,5 +1,6 @@
 "use client";
 
+import { FaEnvelope, FaGithub, FaLinkedinIn, FaLocationDot, FaPaperPlane, FaPhone, FaWhatsapp } from "react-icons/fa6";
 import { useLanguage } from "@/app/context/LanguageContext";
 import "./contact.css";
 
@@ -18,7 +19,7 @@ const Contact = () => {
 					<div className="lg:w-1/3 space-y-8 w-full">
 						<a href="mailto:roshdy.mammdouh@gmail.com" aria-label={t.contact.cards.emailAria}>
 							<div className="card" style={{ "--hover-x": `${hoverShift}px` } as React.CSSProperties}>
-								<i className="fa-solid fa-envelope info-icon"></i>
+								<FaEnvelope className="info-icon shrink-0" aria-hidden="true" />
 								<div>
 									<h3>{t.contact.cards.emailTitle}</h3>
 									<p>roshdy.mammdouh@gmail.com</p>
@@ -27,7 +28,7 @@ const Contact = () => {
 						</a>
 						<a href="tel:+201117651690" aria-label={t.contact.cards.phoneAria}>
 							<div className="card" style={{ "--hover-x": `${hoverShift}px` } as React.CSSProperties}>
-								<i className="fa-solid fa-phone info-icon"></i>
+								<FaPhone className="info-icon shrink-0" aria-hidden="true" />
 								<div>
 									<h3>{t.contact.cards.phoneTitle}</h3>
 									<p dir="ltr">+02 0111 765 1690</p>
@@ -35,7 +36,7 @@ const Contact = () => {
 							</div>
 						</a>
 						<div className="card" style={{ "--hover-x": `${hoverShift}px` } as React.CSSProperties}>
-							<i className="fa-solid fa-location-dot info-icon"></i>
+							<FaLocationDot className="info-icon shrink-0" aria-hidden="true" />
 							<div>
 								<h4>{t.contact.cards.locationTitle}</h4>
 								<p>{t.contact.cards.locationValue}</p>
@@ -44,13 +45,13 @@ const Contact = () => {
 
 						<div className="social-links flex gap-4 mt-10">
 							<a href="https://wa.me/+0201117651690" className="social-btn" aria-label={t.contact.social.whatsappAria}>
-								<i className="fa-brands fa-whatsapp"></i>
+								<FaWhatsapp aria-hidden="true" />
 							</a>
 							<a href="https://github.com/Roshdy0" target="_blank" rel="noreferrer" className="social-btn" aria-label={t.contact.social.githubAria}>
-								<i className="fa-brands fa-github"></i>
+								<FaGithub aria-hidden="true" />
 							</a>
 							<a href="https://www.linkedin.com/in/roshdy-mammdouh-2b29653b1/" target="_blank" rel="noreferrer" className="social-btn" aria-label={t.contact.social.linkedinAria}>
-								<i className="fa-brands fa-linkedin-in"></i>
+								<FaLinkedinIn aria-hidden="true" />
 							</a>
 						</div>
 					</div>
@@ -71,7 +72,7 @@ const Contact = () => {
 								aria-label={t.contact.form.messagePlaceholder}
 							></textarea>
 							<button type="submit" className="submit-btn" aria-label={t.contact.form.submitAria}>
-								{t.contact.form.submitButton} <i className="fa-solid fa-paper-plane ms-2"></i>
+								{t.contact.form.submitButton} <FaPaperPlane className="inline-block ms-2" aria-hidden="true" />
 							</button>
 						</form>
 					</div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { Link } from "react-scroll";
-import { X, Home, Code, User, Briefcase, Mail } from "lucide-react";
+import { FaBriefcase, FaCode, FaEnvelope, FaHouse, FaUser, FaXmark } from "react-icons/fa6";
 import { useLanguage } from "@/app/context/LanguageContext";
 import "./MobileMenu.css";
 
@@ -15,11 +15,11 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
 	const slideFrom = lang === "ar" ? "-100%" : "100%";
 
 	const menuLinks = [
-		{ to: "home", name: t.nav.home, href: "#home", icon: <Home size={20} /> },
-		{ to: "skills", name: t.nav.skills, href: "#skills", icon: <Code size={20} /> },
-		{ to: "about", name: t.nav.about, href: "#about", icon: <User size={20} /> },
-		{ to: "projects", name: t.nav.projects, href: "#projects", icon: <Briefcase size={20} /> },
-		{ to: "contact", name: t.nav.contact, href: "#contact", icon: <Mail size={20} /> },
+		{ to: "home", name: t.nav.home, href: "#home", icon: <FaHouse size={20} aria-hidden="true" /> },
+		{ to: "skills", name: t.nav.skills, href: "#skills", icon: <FaCode size={20} aria-hidden="true" /> },
+		{ to: "about", name: t.nav.about, href: "#about", icon: <FaUser size={20} aria-hidden="true" /> },
+		{ to: "projects", name: t.nav.projects, href: "#projects", icon: <FaBriefcase size={20} aria-hidden="true" /> },
+		{ to: "contact", name: t.nav.contact, href: "#contact", icon: <FaEnvelope size={20} aria-hidden="true" /> },
 	];
 
 	if (!isOpen) return null;
@@ -30,7 +30,7 @@ const MobileMenu = ({ isOpen, onClose }: MobileMenuProps) => {
 				<div className="mobile-menu-header">
 					<span className="mobile-logo">ROSHDY.DEV</span>
 					<button type="button" className="close-btn" onClick={onClose} aria-label={t.nav.closeMenuAria}>
-						<X size={28} />
+						<FaXmark size={28} aria-hidden="true" />
 					</button>
 				</div>
 

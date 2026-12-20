@@ -3,9 +3,7 @@
 import "./projects.css";
 import Link from "next/link";
 import Image from "next/image";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { faLink } from "@fortawesome/free-solid-svg-icons";
+import { FaGithub, FaLink } from "react-icons/fa6";
 import { useLanguage } from "@/app/context/LanguageContext";
 
 const Projects = () => {
@@ -27,11 +25,11 @@ const Projects = () => {
 
 								<div className="project-links">
 									<a href={project.github} target="_blank" className="icon-link" rel="noreferrer" aria-label={`${project.title} - ${t.projects.githubAriaSuffix}`}>
-										<FontAwesomeIcon icon={faGithub} size="2x" />
+										<FaGithub size={28} aria-hidden="true" />
 									</a>
 
 									<Link href={project.demo} target="_blank" className="icon-link demo-btn" rel="noopener noreferrer" aria-label={`${project.title} - ${t.projects.demoAriaSuffix}`}>
-										<FontAwesomeIcon icon={faLink} />
+										<FaLink aria-hidden="true" />
 									</Link>
 								</div>
 							</div>
@@ -53,7 +51,7 @@ const Projects = () => {
 
 				<div className="text-center mt-16">
 					<a href="https://github.com/Roshdy0" target="_blank" className="view-more-btn" rel="noreferrer" aria-label={t.projects.viewAllAria}>
-						{t.projects.viewAllButton} <i className="fa-brands fa-github ms-2"></i>
+						{t.projects.viewAllButton} <FaGithub className="inline-block ms-2" aria-hidden="true" />
 					</a>
 				</div>
 			</div>

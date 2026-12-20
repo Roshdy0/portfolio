@@ -1,6 +1,6 @@
 "use client";
 
-import { Menu } from "lucide-react";
+import { FaBars } from "react-icons/fa6";
 import { Link } from "react-scroll";
 import ThemeToggle from "./ThemeToggle";
 import { useState, useEffect } from "react";
@@ -52,7 +52,6 @@ const Header = () => {
 
 					<ThemeToggle />
 
-					{/* Mobile Menu */}
 					<button
 						type="button"
 						className="mobile-toggle md:hidden bg-transparent border-none text-[--text-main] cursor-pointer flex items-center justify-center p-2"
@@ -60,12 +59,11 @@ const Header = () => {
 						style={{ color: "var(--text-main)" }}
 						aria-label={t.nav.openMenuAria}
 					>
-						<Menu size={28} />
+						<FaBars size={24} aria-hidden="true" />
 					</button>
 				</div>
 			</nav>
 
-			{/* Mobile Menu */}
 			<MobileMenu isOpen={isMobileMenuOpen} onClose={() => setIsMobileMenuOpen(false)} />
 		</header>
 	);
