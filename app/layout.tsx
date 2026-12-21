@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "next-themes";
 import { Cairo, Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import SecurityCode from "./component/SecurityCode/SecurityCode";
@@ -61,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 						<SecurityCode>{children}</SecurityCode>
 					</ThemeProvider>
 				</LanguageProvider>
+				<Analytics />
 			</body>
 		</html>
 	);
